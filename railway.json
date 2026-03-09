@@ -1,0 +1,6 @@
+
+{
+  "deploy": {
+    "startCommand": "python backend/app/main.py"
+  }
+}
